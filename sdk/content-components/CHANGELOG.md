@@ -1,3 +1,7 @@
+## 1.3.0 (December 15, 2026)
+
+- Update internal packages and resolved minor issues
+
 ## 1.2.0 (November 18, 2026)
 
 - Added the `suppress-open` attribute to `ContentAreaElement` and `QuickDriveElement`. When set,
