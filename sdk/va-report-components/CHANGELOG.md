@@ -1,3 +1,8 @@
+## 2.41.0 (December 17, 2026)
+
+### Added
+- SAS Viya 2026.12 support (Report Package version 76)
+
 ## 2.40.0 (November 19, 2026)
 
 ### Added
